@@ -1,0 +1,169 @@
+
+CraftKart – Full-Stack E-Commerce Platform
+
+CraftKart is a complete multi-role e-commerce application featuring separate interfaces and authentication flows for **Buyers**, **Sellers**, and **Admins**.
+This repository includes both:
+* **Frontend:** React + Tailwind CSS
+* **Backend:** Node.js + Express + MongoDB
+
+Features
+
+##  Buyer
+
+* Browse categories & products
+* View product details
+* Add items to cart
+* Secure checkout (Stripe Payments + Cash on Delivery)
+* Track orders & view order history
+* Profile & authentication management
+
+## Seller
+
+* Seller registration & login
+* Dashboard with earnings and analytics
+* Add, edit, delete products
+* Manage stock
+* View and manage incoming orders
+
+## Admin
+
+* Admin login
+* Dashboard for managing:
+
+  * Buyers
+  * Sellers
+  * Orders
+* Seller verification tools
+* Reporting panel
+
+---
+
+# Tech Stack
+### **Frontend**
+
+* React
+* Tailwind CSS
+* React Router
+* Axios
+
+### **Backend**
+
+* Node.js
+* Express
+* MongoDB (Mongoose)
+* JWT Authentication
+* Stripe Payments
+* Supabase (for file uploads)
+
+---
+
+# Getting Started
+
+## 🔧 Prerequisites
+
+
+* **Node.js** (v16+ recommended)
+* **MongoDB Atlas** or Local MongoDB
+* **Stripe Account (test keys)**
+* **Supabase Account** (for storage bucket)
+
+# Installation
+
+## 1. Clone the Repository oe Extract from zip file
+
+```
+git clone https://github.com/amnaasimkhan/CraftKart
+cd CraftKart
+```
+
+---
+
+# 2. Install Dependencies
+
+### Backend:
+
+cd backend
+npm install
+
+### Frontend:
+
+cd ../frontend
+npm install
+
+
+#  3. Configure Environment Variables
+
+You **must** create two `.env` files:
+
+
+## **backend/.env**
+
+
+PORT=5000
+NODE_ENV=development
+
+# MongoDB
+MONGODB_URI=replace_with_your_mongodb_uri
+
+# JWT
+JWT_SECRET=replace_with_secure_token
+JWT_REFRESH_SECRET=replace_with_refresh_token
+JWT_EXPIRE=24h
+JWT_REFRESH_EXPIRE=7d
+
+# Stripe
+STRIPE_SECRET_KEY=replace_with_your_stripe_secret_key
+STRIPE_PUBLISHABLE_KEY=replace_with_your_stripe_public_key
+
+# Frontend URL
+FRONTEND_URL=http://localhost:3000
+
+# Supabase
+BUCKET_NAME=replace_with_bucket_name
+SUPABASE_URL=replace_with_supabase_url
+SUPABASE_ANON_KEY=replace_with_supabase_anon_key
+
+
+## **frontend/.env**
+
+REACT_APP_API_URL=http://localhost:5000/api
+
+# Stripe
+REACT_APP_STRIPE_PUBLIC_KEY=replace_with_stripe_public_key
+
+# Supabase
+REACT_APP_BUCKET_NAME=replace_with_bucket_name
+REACT_APP_SUPABASE_URL=replace_with_supabase_url
+REACT_APP_SUPABASE_ANON_KEY=replace_with_supabase_anon_key
+REACT_APP_DOCS_BUCKET=seller-documents
+
+# 4. Run the Backend
+
+
+cd backend
+npm run dev
+
+Backend will run on:
+ **[http://localhost:5000](http://localhost:5000)**
+
+# 5. Run the Frontend
+
+
+cd frontend
+npm start
+
+Frontend will run on:
+**[http://localhost:3000](http://localhost:3000)**
+
+
+#  6. Access the Application
+
+ Service                    URL                                             
+ Frontend               [http://localhost:3000](http://localhost:3000) 
+ Backend API            [http://localhost:5000](http://localhost:5000) 
+ //register yourself as a seller first to access seller portal 
+ Seller Portal          [http://localhost:3000/seller/register](http://localhost:3000/seller/register)
+ Admin Portal           [http://localhost:3000/admin/login](http://localhost:3000/admin/login)
+
+
+
